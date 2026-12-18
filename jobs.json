@@ -1004,6 +1004,11 @@
             "company": "BSA Corporation Ltd",
             "deadline": "19/12/2026",
             "link": "https://tp.bitmesra.co.in/job/notice/1b82824edd628d805969b5f4eb4c168c"
+        },
+        "Intellipaat_08/12/2026": {
+            "company": "Intellipaat",
+            "deadline": "08/12/2026",
+            "link": "https://tp.bitmesra.co.in/job/notice/15896afa9ea2071c36b20d5a120105f5"
         }
     },
     "notifications": {
@@ -2909,6 +2914,18 @@
         },
         "Bajaj Finance Limited : INTERVIEWS - HR": {
             "title": "Bajaj Finance Limited : INTERVIEWS - HR",
+            "summary": "HR Update (No summary generated)"
+        },
+        "JSW Group : INTERVIEWS - Technical": {
+            "title": "JSW Group : INTERVIEWS - Technical",
+            "summary": "HR Update (No summary generated)"
+        },
+        "SBI Funds Management Limited (SBIFM) : INTERVIEWS - HR": {
+            "title": "SBI Funds Management Limited (SBIFM) : INTERVIEWS - HR",
+            "summary": "HR Update (No summary generated)"
+        },
+        "Floworks AI : INTERVIEWS - HR": {
+            "title": "Floworks AI : INTERVIEWS - HR",
             "summary": "HR Update (No summary generated)"
         }
     }
