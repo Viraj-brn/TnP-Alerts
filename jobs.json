@@ -1019,6 +1019,11 @@
             "company": "Berger Paints",
             "deadline": "23/12/2026",
             "link": "https://tp.bitmesra.co.in/job/notice/da8acd874fcd6462927486bfb2022a7b"
+        },
+        "SS_Rail_Tech_18/12/2026": {
+            "company": "SS Rail Tech",
+            "deadline": "18/12/2026",
+            "link": "https://tp.bitmesra.co.in/job/notice/f9df2b1a693636ea835c8a0827ce34d0"
         }
     },
     "notifications": {
@@ -2956,6 +2961,14 @@
         },
         "Learners Track Shortlist for PI": {
             "title": "Learners Track Shortlist for PI",
+            "summary": "HR Update (No summary generated)"
+        },
+        "Akrenix Solutions PI Schedule": {
+            "title": "Akrenix Solutions PI Schedule",
+            "summary": "HR Update (No summary generated)"
+        },
+        "Launched Global PI Shortlist": {
+            "title": "Launched Global PI Shortlist",
             "summary": "HR Update (No summary generated)"
         }
     }
