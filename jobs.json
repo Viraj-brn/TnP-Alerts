@@ -1034,6 +1034,26 @@
             "company": "Dr Reddy\u2019s Laboratories",
             "deadline": "23/12/2026",
             "link": "https://tp.bitmesra.co.in/job/notice/ac1d3b5eaf9beae0308685c0bb4139b9"
+        },
+        "Cosmo_First_Limited_25/12/2026": {
+            "company": "Cosmo First Limited",
+            "deadline": "25/12/2026",
+            "link": "https://tp.bitmesra.co.in/job/notice/0890364d674fe44b5396278b785fd370"
+        },
+        "Sterling_and_Wilson_Private_Ltd_24/12/2026": {
+            "company": "Sterling and Wilson Private Ltd",
+            "deadline": "24/12/2026",
+            "link": "https://tp.bitmesra.co.in/job/notice/0edf03eb40d89ef4e193aa48d75e5a6f"
+        },
+        "Space_Philic_Pvt._Ltd_24/12/2026": {
+            "company": "Space Philic Pvt. Ltd",
+            "deadline": "24/12/2026",
+            "link": "https://tp.bitmesra.co.in/job/notice/c025687b063fbdd56df4563d8f185c3e"
+        },
+        "MECON_Limited_23/12/2026": {
+            "company": "MECON Limited",
+            "deadline": "23/12/2026",
+            "link": "https://tp.bitmesra.co.in/job/notice/fd7150df43348e7271a59a05892ce0f0"
         }
     },
     "notifications": {
@@ -3024,6 +3044,14 @@
         "Asyvyas Solution | Rescheduled Online interview (for Missed candidates)": {
             "title": "Asyvyas Solution | Rescheduled Online interview (for Missed candidates)",
             "summary": "\u2022 This is to inform that those who have missed the interview today scheduled after 3:30 will have their interview tomorrow 23rd December from 11am."
+        },
+        "Grid Dynamics Grid Dynamics - Technical Assessment Notice": {
+            "title": "Grid Dynamics Grid Dynamics - Technical Assessment Notice",
+            "summary": "HR Update (No summary generated)"
+        },
+        "MECON Limited Graduate/Diploma Apprentice (NATS 2026\u201327)": {
+            "title": "MECON Limited Graduate/Diploma Apprentice (NATS 2026\u201327)",
+            "summary": "HR Update (No summary generated)"
         }
     }
 }
