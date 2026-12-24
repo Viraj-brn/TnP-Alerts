@@ -1054,6 +1054,11 @@
             "company": "MECON Limited",
             "deadline": "23/12/2026",
             "link": "https://tp.bitmesra.co.in/job/notice/fd7150df43348e7271a59a05892ce0f0"
+        },
+        "Sun_Pharma_26/12/2026": {
+            "company": "Sun Pharma",
+            "deadline": "26/12/2026",
+            "link": "https://tp.bitmesra.co.in/job/notice/7bb5abe16e7bb4ee1f11f2597b1964af"
         }
     },
     "notifications": {
@@ -3051,6 +3056,26 @@
         },
         "MECON Limited Graduate/Diploma Apprentice (NATS 2026\u201327)": {
             "title": "MECON Limited Graduate/Diploma Apprentice (NATS 2026\u201327)",
+            "summary": "HR Update (No summary generated)"
+        },
+        "Unlox Academy : INTERVIEWS - HR": {
+            "title": "Unlox Academy : INTERVIEWS - HR",
+            "summary": "HR Update (No summary generated)"
+        },
+        "1VP \u2013 DEBARMENT FROM PLACEMENT PORTAL": {
+            "title": "1VP \u2013 DEBARMENT FROM PLACEMENT PORTAL",
+            "summary": "\u2022 All candidates are advised to check their assigned timings in the previous notice."
+        },
+        "1VP GD UPDATE": {
+            "title": "1VP GD UPDATE",
+            "summary": "\u2022 All shortlisted candidates are hereby informed that the GD schedule for 24th December 2026 (Thursday) has been updated. The revised group timings are mentioned below. \u00a0MEET LINK WILL BE MAILED\n\u2022 * AM-1: 1:30 PM \u2013 1:45 PM (9 Candidates)\n\u2022 * AM-2: 1:45 PM \u2013 2:00 PM (8 Candidates)\n\u2022 * AM-3: 2:00 PM \u2013 2:15 PM (8 Candidates)\n\u2022 * AM-4: 2:15 PM \u2013 2:30 PM (8 Candidates)\n\u2022 * BD-1: 2:30 PM \u2013 2:50 PM (10 Candidates)\n\u2022 * BD-2: 2:50 PM \u2013 3:10 PM (10 Candidates)\n\u2022 * BD-3: 3:10 PM \u2013 3:25 PM (9 Candidates)\n\u2022 1. All candidates must join their respective GD slots on time.\n\u2022 2. Candidates who have applied but fail to attend the GD will be immediately debarred from the placement portal.\n\u2022 All candidates are advised to check their respective timings carefully and ensure their availability."
+        },
+        "Tech Mahindra Offer Acceptance": {
+            "title": "Tech Mahindra Offer Acceptance",
+            "summary": "HR Update (No summary generated)"
+        },
+        "Tech Mahindra : INTERVIEWS - HR": {
+            "title": "Tech Mahindra : INTERVIEWS - HR",
             "summary": "HR Update (No summary generated)"
         }
     }
