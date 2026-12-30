@@ -1094,6 +1094,16 @@
             "company": "Tata Steel Limited",
             "deadline": "02/01/2027",
             "link": "https://tp.bitmesra.co.in/job/notice/fda3d7b19097c455d1b0b981f0a9ca07"
+        },
+        "Tata_Consulting_Engineers_04/01/2027": {
+            "company": "Tata Consulting Engineers",
+            "deadline": "04/01/2027",
+            "link": "https://tp.bitmesra.co.in/job/notice/b5b2e1a242d1141f31c0be66f71f451c"
+        },
+        "AbsoluteLabs_Consulting_Limited_01/01/2027": {
+            "company": "AbsoluteLabs Consulting Limited",
+            "deadline": "01/01/2027",
+            "link": "https://tp.bitmesra.co.in/job/notice/af47f9a770c3fb7a955071e04e6f4d65"
         }
     },
     "notifications": {
@@ -3207,6 +3217,26 @@
         },
         "PACCAR India Private Limited Paccar Interview removed candidates": {
             "title": "PACCAR India Private Limited Paccar Interview removed candidates",
+            "summary": "HR Update (No summary generated)"
+        },
+        "Akrenix Solutions : INTERVIEWS - HR": {
+            "title": "Akrenix Solutions : INTERVIEWS - HR",
+            "summary": "HR Update (No summary generated)"
+        },
+        "Launched Global Information on Offer Letter": {
+            "title": "Launched Global Information on Offer Letter",
+            "summary": "HR Update (No summary generated)"
+        },
+        "AbsoluteLabs Consulting Limited IMPORTANT: Applied List Reset": {
+            "title": "AbsoluteLabs Consulting Limited IMPORTANT: Applied List Reset",
+            "summary": "HR Update (No summary generated)"
+        },
+        "Tata Consulting Engineers TCE Mandatory Registration Link": {
+            "title": "Tata Consulting Engineers TCE Mandatory Registration Link",
+            "summary": "HR Update (No summary generated)"
+        },
+        "Cracku : INTERVIEWS - HR": {
+            "title": "Cracku : INTERVIEWS - HR",
             "summary": "HR Update (No summary generated)"
         }
     }
